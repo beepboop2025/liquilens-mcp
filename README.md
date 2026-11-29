@@ -106,6 +106,10 @@ Codex:
 
     codex mcp add liquilens --url https://api.liquilens.in/mcp
 
+Gemini CLI: install this repository as an extension, which adds the hosted server.
+
+    gemini extensions install https://github.com/beepboop2025/liquilens-mcp
+
 Cursor: merge the [remote MCP config](https://liquilens.in/developers/recipes/cursor-mcp.json)
 into `.cursor/mcp.json` for one project or `~/.cursor/mcp.json` for all projects.
 The download includes the companion Seiche funding endpoint. Preserve existing entries.
