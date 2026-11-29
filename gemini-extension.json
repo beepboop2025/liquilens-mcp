@@ -1,0 +1,11 @@
+{
+  "name": "liquilens",
+  "version": "1.8.4",
+  "description": "Free bank-filing and counterparty research; cited evidence limits; the public MCP is open to all.",
+  "mcpServers": {
+    "liquilens": {
+      "httpUrl": "https://api.liquilens.in/mcp",
+      "timeout": 30000
+    }
+  }
+}
