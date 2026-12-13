@@ -246,7 +246,7 @@ serves `validated_backtest_eligible: false` and `real_money_eligible: false`.
 - Palimpsest (`https://api.seiche.info/palimpsest/mcp`): live internet-censorship signals
 - [LiquiLens Undertow](https://liquilens-undertow.com/developers/): market liquidity and exit-cost research, with a Telegram front door at [t.me/undertow_LiquiLens_bot](https://t.me/undertow_LiquiLens_bot)
 
-Product: [liquilens.in](https://liquilens.in) · Live demo: [demo.liquilens.in](https://demo.liquilens.in)
+Product: [liquilens.in](https://liquilens.in) · Reviewer walkthrough (access on request): [demo.liquilens.in](https://demo.liquilens.in)
 
 ## Directory listing
 
