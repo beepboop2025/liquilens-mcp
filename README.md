@@ -1,4 +1,6 @@
 # LiquiLens MCP: source-cited Indian bank and lender research for AI agents
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-beepboop2025-liquilens-mcp-15dc236b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-beepboop2025-liquilens-mcp-15dc236b)
+
 
 [![Nine lines on one clock, year by year: stress in world markets, what India pays to borrow, gold, one district's rain and night lights, and one co-operative bank's loans, late repayments and bad loans](https://liquilens.in/sample/instrument.svg)](https://liquilens.in/sample/)
 
