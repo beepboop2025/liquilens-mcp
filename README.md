@@ -229,6 +229,17 @@ a downloadable workflow does not imply acceptance into n8n's template library.
 | `institution_health_check` | One lender health check with the historical-evidence boundary and uncertainty attached |
 | `stress_evidence_pack` | Region-specific evidence for India, the United States, Europe, or the cross-market summary |
 
+## Paid keys
+
+The research tools above are free and need no key. A paid LiquiLens key works on the
+same MCP server and on the REST API. It adds past-date reads and history wherever every
+cited source can be sold, the scoring detail behind each lender, and the source link of
+every figure in bulk.
+
+Analyst is for one person; Team is for up to five people in one company. Buyers in India
+pay in rupees. Buyers elsewhere pay by card in US dollars.
+[Buy a key](https://account.liquilens.in/buy/) · [All plans and prices](https://liquilens.in/pricing/)
+
 ## The governance line
 
 The generative layer explains; **deterministic screening policy scores.** Historical
