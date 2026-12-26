@@ -201,7 +201,7 @@ a downloadable workflow does not imply acceptance into n8n's template library.
 | `evidence_institution` | One Indian institution's construction-PIT crisis replay with sourced quarterly rows |
 | `evidence_markets` | Historical-evidence status for all three markets, with `validated_backtest_eligible` and `real_money_eligible` served explicitly |
 | `evidence_us` | US historical-evidence status (`CURRENT_AMENDED_CONSTRUCTION_PIT`), read live from `/api/evidence/markets`; both eligibility flags false |
-| `failure_radar_board` | The live board: every Indian lender with a fresh vetted dossier, including failure PD term structure (12/24/36m), RBI action-zone status, funding fragility, market distance to default, and watchlist tier under a published rule |
+| `failure_radar_board` | The live board: every Indian lender with a fresh vetted dossier, including failure PD term structure (12/24/36m), RBI action-zone status, funding fragility, market distance to default, and a watchlist tier, which is held back while the tiers are re-validated (`tier_publication` in the reply says so) |
 | `failure_radar_institution` | One institution in depth: PD trajectory with drivers, PCA/SAF headroom history, forensic screen, market reading |
 | `forward_odds` | Counted forward stress odds for each public-signal layer, withheld until the layer has enough observed history |
 | `household_credit_board` | Is stress transmitting through household balance sheets? Fed delinquency and charge-off legs against each leg's own trailing decade, two-sided revolving-credit velocity, debt service as unscored context |
@@ -211,10 +211,10 @@ a downloadable workflow does not imply acceptance into n8n's template library.
 | `latest_article` | Today's exact evidence-led LiquiLens article, or a labelled historical replay when the evidence did not move |
 | `lending_geography` | Co-operative bank operating areas and the dated district environment, by exact id; facts, never a score |
 | `ontology_context` | Resolves a named bank, NBFC, series, market or place, or a CIN, LEI, ISIN, CUSIP or series code, to one canonical id with its links, events and the reads that serve it; routing, not evidence |
-| `rbi_supervisory_tape` | Latest RBI enforcement actions, each linking to the RBI's own page |
+| `rbi_supervisory_tape` | RBI's newest enforcement actions, each with the date and title of RBI's press release |
 | `research_network` | Bounded source discovery for connected Palimpsest, Seiche and Undertow research with availability and evidence boundaries intact |
 | `stablecoin_rails_board` | Issuer peg, redemption-run, chain-concentration and rail tripwire state; missing data never becomes `CALM` |
-| `universe_search` | RBI's official registered-NBFC registry (9,000+ entries) |
+| `universe_search` | Is a company on RBI's lists of registered NBFCs and asset reconstruction companies? By name or CIN, with the day of the list and, where a later RBI release ended the registration, the date of the order and the number of the release. A registration is not an approval |
 | `verify_published_record` | Independent cryptographic verification of the as-published record |
 
 ## Prompts
@@ -261,7 +261,9 @@ serves `validated_backtest_eligible: false` and `real_money_eligible: false`.
 - Palimpsest (`https://api.seiche.info/palimpsest/mcp`): live internet-censorship signals
 - [LiquiLens Undertow](https://liquilens-undertow.com/developers/): market liquidity and exit-cost research, with a Telegram front door at [t.me/undertow_LiquiLens_bot](https://t.me/undertow_LiquiLens_bot)
 
-Product: [liquilens.in](https://liquilens.in) · Live demo: [demo.liquilens.in](https://demo.liquilens.in)
+Product: [liquilens.in](https://liquilens.in) · Ask a first question: [liquilens.in/start](https://liquilens.in/start/)
+
+Pages to hand to a person, free: [is this lender registered with RBI, or cancelled?](https://liquilens.in/lender-check/) · [which lenders reported this loan app?](https://liquilens.in/loan-apps/) · [what anybody could read before a lender failed](https://liquilens.in/replay/)
 
 ## Directory listing
 
