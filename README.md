@@ -4,6 +4,8 @@
 
 One co-operative bank in Satara, Maharashtra, under everything that reaches it. [Move through the years](https://liquilens.in/sample/).
 
+Made for small and mid-size financial institutions, and for the software they use: co-operative banks, small finance banks, NBFCs, microfinance lenders, brokers and small funds. [What each of them can use today, free or paid](https://liquilens.in/institutions/).
+
 ## Connect and ask one question
 
 Hosted Streamable HTTP MCP; no local server or API key for public read-only tools.
